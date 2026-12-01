@@ -1,0 +1,49 @@
+{
+  "echantillon": 1000,
+  "dns_exploitable": 995,
+  "dns_erreur": 5,
+  "dmarc_aucun": 167,
+  "dmarc_none": 235,
+  "dmarc_quarantine": 206,
+  "dmarc_reject": 387,
+  "spf_absent": 100,
+  "spf_invalide": 5,
+  "mx_present": 832,
+  "joignables_443": 816,
+  "cert_moins_30j": 46,
+  "cert_expire": 5,
+  "par_extension": {
+    ".fr": {
+      "echantillon": 500,
+      "dns_exploitable": 499,
+      "dns_erreur": 1,
+      "dmarc_aucun": 77,
+      "dmarc_none": 161,
+      "dmarc_quarantine": 116,
+      "dmarc_reject": 145,
+      "spf_absent": 38,
+      "spf_invalide": 3,
+      "mx_present": 467,
+      "joignables_443": 447,
+      "cert_moins_30j": 29,
+      "cert_expire": 3
+    },
+    ".co.uk": {
+      "echantillon": 500,
+      "dns_exploitable": 496,
+      "dns_erreur": 4,
+      "dmarc_aucun": 90,
+      "dmarc_none": 74,
+      "dmarc_quarantine": 90,
+      "dmarc_reject": 242,
+      "spf_absent": 62,
+      "spf_invalide": 2,
+      "mx_present": 365,
+      "joignables_443": 369,
+      "cert_moins_30j": 17,
+      "cert_expire": 2
+    }
+  },
+  "date": "2026-12-01",
+  "source": "Tranco top-1m.csv"
+}
